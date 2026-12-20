@@ -52,6 +52,7 @@ Tools we build and use every day — free, no signup.
 
 - [MyToolster](https://mytoolster.com) — 50+ free browser-based utilities: converters, calculators, generators, AI detectors.
 - [MyToolster Audio/Video to Text](https://mytoolster.com) — Free transcription in the browser, no upload needed.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## 🖥 Run Models Locally
 
