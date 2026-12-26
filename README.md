@@ -34,6 +34,7 @@ Tools we build and use every day — free, no signup.
 - [Duck.ai](https://duck.ai) — DuckDuckGo's free, private AI chat with multiple models.
 - [Poe](https://poe.com) — Chat with many AI models in one place, free plan available.
 - [HuggingChat](https://huggingface.co/chat) — Open-source chat UI by Hugging Face, free.
+- [Seb AI](https://sebaioffical.lovable.app) — Free AI chat, no sign-up; unlimited free-model messages (S1 Mini/S1/S1 Pro/S2/Coder/S3) plus 12 premium messages/day (S4/S4.1), SebImage V1 free, tools and reasoning supported. Pushing the AI frontier.
 
 ## 🎨 Image Generation & Editing
 
