@@ -52,6 +52,7 @@ Tools we build and use every day — free, no signup.
 
 - [MyToolster](https://mytoolster.com) — 50+ free browser-based utilities: converters, calculators, generators, AI detectors.
 - [MyToolster Audio/Video to Text](https://mytoolster.com) — Free transcription in the browser, no upload needed.
+- [Shuka Planet (数卡星球)](https://shukaplanet.com) — Free AI subscription price comparison (ChatGPT Plus, Claude, Gemini) with a public JSON API; no signup or card required to browse. Operator self-submitted; also sells its own Plus plan at ¥118/month.
 
 ## 🖥 Run Models Locally
 
