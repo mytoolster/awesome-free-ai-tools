@@ -52,6 +52,7 @@ Tools we build and use every day — free, no signup.
 
 - [MyToolster](https://mytoolster.com) — 50+ free browser-based utilities: converters, calculators, generators, AI detectors.
 - [MyToolster Audio/Video to Text](https://mytoolster.com) — Free transcription in the browser, no upload needed.
+- [LobbyClip photo layout](https://www.lobbyclip.com/#studio) — Free browser-local two-photo branded PNG layout; separate AI video generation is paid.
 
 ## 🖥 Run Models Locally
 
