@@ -47,6 +47,7 @@ Tools we build and use every day — free, no signup.
 - [Hugging Face Spaces](https://huggingface.co/spaces) — Host and discover thousands of free community-built ML demos.
 - [Ollama](https://ollama.com) — Run open-source LLMs locally, free forever.
 - [LM Studio](https://lmstudio.ai) — Discover, download, and run local LLMs with a simple desktop app.
+- [BotsTest AI Lab](https://ai.botstest.com/) — Free in-browser 3D robotics and embodied-AI simulation environment with 74 MuJoCo Menagerie robots, 41 Easy/Medium/Hard RL and control tasks, and 18 VLA policy benchmarks.
 
 ## ⚡ Productivity & Utilities
 
